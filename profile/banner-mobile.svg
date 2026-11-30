@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="570" viewBox="0 0 680 570" role="img" aria-labelledby="title">
+  <title id="title">ADVANCE</title>
+  <defs>
+    <linearGradient id="wash" x2="1" y2="1"><stop stop-color="#172c3a"/><stop offset="1" stop-color="#0c1420"/></linearGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#8cadbd" opacity=".13"/></pattern>
+  </defs>
+  <rect width="680" height="570" rx="22" fill="url(#wash)"/>
+  <rect x="1" y="1" width="678" height="568" rx="22" fill="url(#dots)" stroke="#314656"/>
+  <rect width="6" height="570" rx="3" fill="#7bf7d0"/>
+  <g transform="translate(47 65) scale(1.46)" fill="#fff" fill-rule="evenodd">
+    <path d="M40 4.6L37.7 6L35.6 9L5.6 69L4.3 72L5 72.6L30 72.3L73.6 47L73.1 45L66 31.7L62 33.7L33 52.3L32 52L44.5 27L45 26.6L45.3 27L49.5 36L51 37.6L61 31.3L63.7 29L51.7 5L50 4.2Z M76 49.7L59 59.5L57.5 61L61.5 69L64 72.6L86 72.6L87.3 72Z"/>
+    <path d="M339 17L334 18.5L330 20.9L326.8 24L324.8 27L322.6 33L322.1 38L322.5 43L324.9 50L330 56.1L336 59.3L341 60.3L345 60.2L350 59.2L354 57.4L359 53.3L359.2 52L354 47L348 51.4L344 52L339 51.5L335 49.1L331.9 45L330.8 41L330.8 36L331.8 32L335 27.7L339 25.5L344 24.7L349 25.8L354 29.8L359 25L359.4 24L356 20.8L350 17.7L345 16.6Z M125 17.5L123.9 19L109.8 59L111 59.5L118 59.3L121 51.3L122 50.5L137 50.5L140.4 59L141 59.4L148 59.5L148.6 59L147.3 54L134.4 18L133 17.5Z M156 17.5L155.3 18L155.4 59L157 59.5L174 59.4L178 58.5L183 56.1L188.3 51L190.5 47L191.3 44L191.7 39L191.2 33L190.4 30L188.3 26L184 21.6L179 18.7L174 17.6Z M197 17.8L212.5 59L213 59.4L221 59.5L222.3 58L237.3 18L236 17.5L229 17.5L228.1 18L219.2 43L217 47.8L206 18L205 17.5Z M248 17.5L246.9 19L232.9 59L234 59.5L241 59.4L244 51.4L245 50.5L260 50.5L263.5 59L264 59.4L271 59.5L271.7 59L270.3 54L257.5 18L256 17.5Z M280 17.5L279.4 18L279.5 59L280 59.5L287 59.4L287.6 59L288 32.4L289 33L307 58.9L308 59.5L315 59.4L315.4 58L315.4 18L314 17.5L308 17.5L307 18L307 43L306.9 44L306 44.3L287.7 18L287 17.5Z M366 17.7L365.8 59L367 59.5L395 59.3L395.3 53L394.6 52L375 51.8L374.4 51L374.4 43L375 42.2L392 42.1L392.7 41L392.7 35L392 34.4L376 34.4L374.5 34L374.4 26L375 25L395 24.6L395.3 18L394 17.5Z M165 24.9L163.7 26L163.7 51L165 51.9L175 51.2L179 48.7L181.4 46L182.3 44L183.3 39L182.3 33L181.4 31L179 28.1L175 25.6Z M129 28.2L124 43L134 43.4L134.4 42L132.4 36L130.3 30Z M252 28.3L247.1 43L257 43.4L257.4 42L255.4 36L253.4 30Z"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="54" y="215" fill="#7bf7d0" font-size="37" font-weight="650">Projetos digitais</text>
+    <text x="54" y="253" fill="#c2d2da" font-size="25">Código e documentação da organização.</text>
+  </g>
+  <g transform="translate(159 315) scale(1.02)" aria-hidden="true">
+    <path d="M-22 22H-40V221H300" stroke="#7bf7d0" stroke-opacity=".42" stroke-dasharray="4 7" fill="none"/>
+    <rect width="324" height="202" rx="14" fill="#102331" stroke="#496676"/>
+    <path d="M0 34H324" stroke="#496676"/>
+    <circle cx="18" cy="17" r="4" fill="#ffbd7a"/>
+    <circle cx="33" cy="17" r="4" fill="#547585"/>
+    <circle cx="48" cy="17" r="4" fill="#7bf7d0"/>
+    <rect x="205" y="13" width="94" height="8" rx="4" fill="#2b4858"/>
+    <rect x="21" y="56" width="122" height="7" rx="3.5" fill="#7bf7d0" opacity=".8"/>
+    <rect x="21" y="78" width="140" height="13" rx="4" fill="#c7dee5"/>
+    <rect x="21" y="99" width="102" height="13" rx="4" fill="#c7dee5" opacity=".76"/>
+    <rect x="21" y="137" width="128" height="5" rx="2.5" fill="#5e7b89"/>
+    <rect x="21" y="151" width="108" height="5" rx="2.5" fill="#5e7b89"/>
+    <rect x="181" y="55" width="119" height="121" rx="10" fill="#142d3b" stroke="#365767"/>
+    <path d="m223 89-24 25 24 25m35-50 24 25-24 25m-10-56-14 62" fill="none" stroke="#7bf7d0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
