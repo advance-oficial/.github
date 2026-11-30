@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 640px)" srcset="./banner-mobile.svg" />
-  <img src="./banner.svg" width="100%" alt="ADVANCE. Projetos digitais, código e documentação." />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/advance-oficial/.github/8de73976d2c5510c264263e1462fa32bc304b991/profile/banner-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/advance-oficial/.github/8de73976d2c5510c264263e1462fa32bc304b991/profile/banner.svg" width="100%" alt="ADVANCE. Projetos digitais, código e documentação." />
 </picture>
 
 <br />
