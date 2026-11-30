@@ -1,9 +1,22 @@
-<div align="center">
-  <img src="./banner.svg" alt="ADVANCE" width="1280">
-  <p>Código e documentação dos projetos da ADVANCE.</p>
-  <p>
-    <a href="https://github.com/orgs/advance-oficial/repositories">Repositórios</a>
-    &nbsp;·&nbsp;
-    <a href="mailto:advanceorganizacao@gmail.com">Contato</a>
-  </p>
-</div>
+<picture>
+  <source media="(max-width: 640px)" srcset="./banner-mobile.svg" />
+  <img src="./banner.svg" width="100%" alt="ADVANCE. Projetos digitais, código e documentação." />
+</picture>
+
+<br />
+
+## Sobre a ADVANCE
+
+Este é o espaço da **ADVANCE** no GitHub. Aqui reunimos os repositórios e a documentação dos nossos projetos.
+
+<br />
+
+## Projetos
+
+[Ver repositórios da ADVANCE →](https://github.com/orgs/advance-oficial/repositories)
+
+<br />
+
+## Contato
+
+[advanceorganizacao@gmail.com](mailto:advanceorganizacao@gmail.com)
