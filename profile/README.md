@@ -7,11 +7,17 @@
 
 ## Sobre a ADVANCE
 
-Este é o espaço da **ADVANCE** no GitHub. Aqui reunimos os repositórios e a documentação dos nossos projetos.
+A **ADVANCE** é uma empresa de serviços digitais. Desenvolvemos **sites institucionais, landing pages e interfaces web responsivas** para negócios que querem apresentar seus serviços, divulgar projetos e facilitar o contato com clientes.
 
 <br />
 
 ## Projetos
+
+### Connect BF
+
+Landing page que apresenta programas de intercâmbio esportivo internacional.
+
+[Ver o site da Connect BF →](https://connect-landing-one-snowy.vercel.app/)
 
 [Ver repositórios da ADVANCE →](https://github.com/orgs/advance-oficial/repositories)
 
